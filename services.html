@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore NexaScale Digital services — web development, UI/UX design, cloud DevOps, and flexible engagement plans.">
+  <title>NexaScale Digital | Services</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">NS</span>
+        <span class="brand-name">NexaScale Digital</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="primary-menu" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow-badge">Our Services</span>
+        <h1>Solutions Built Around Your Growth Stage</h1>
+        <p>Filter our capabilities below or compare project-based and monthly engagement models.</p>
+      </div>
+    </section>
+
+    <!-- Interactive Service Filter -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="tablist" aria-label="Filter services by category">
+          <button type="button" class="filter-pill is-active" data-service-filter="all" role="tab" aria-selected="true">
+            All Services
+          </button>
+          <button type="button" class="filter-pill" data-service-filter="engineering" role="tab" aria-selected="false">
+            Web Engineering
+          </button>
+          <button type="button" class="filter-pill" data-service-filter="design" role="tab" aria-selected="false">
+            UI/UX Design
+          </button>
+          <button type="button" class="filter-pill" data-service-filter="cloud" role="tab" aria-selected="false">
+            Cloud &amp; Growth
+          </button>
+        </div>
+
+        <div class="cards-grid three-cols" id="services-grid">
+          <article class="card service-card" data-category="engineering">
+            <span class="card-tag">Web Engineering</span>
+            <h3>Business &amp; SaaS Web Apps</h3>
+            <p>Custom frontends and RESTful APIs tailored for customer portals, internal dashboards, and booking platforms.</p>
+            <ul class="check-list">
+              <li>Responsive HTML5, CSS3 &amp; React</li>
+              <li>Secure authentication &amp; role access</li>
+              <li>Automated testing &amp; documentation</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="engineering">
+            <span class="card-tag">Web Engineering</span>
+            <h3>E-Commerce Platforms</h3>
+            <p>Conversion-focused storefronts with fast search, smooth checkout flows, and inventory integrations.</p>
+            <ul class="check-list">
+              <li>Mobile-first product catalogs</li>
+              <li>Payment gateway readiness</li>
+              <li>Order tracking &amp; analytics</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="design">
+            <span class="card-tag">UI/UX Design</span>
+            <h3>Product Design &amp; Prototyping</h3>
+            <p>End-to-end wireframes, interactive prototypes, and reusable component libraries for consistent branding.</p>
+            <ul class="check-list">
+              <li>User journey mapping</li>
+              <li>Accessible contrast &amp; typography</li>
+              <li>Developer-ready handoff specs</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="design">
+            <span class="card-tag">UI/UX Design</span>
+            <h3>Website Redesign &amp; Audit</h3>
+            <p>Modernize legacy websites with cleaner navigation, higher readability, and improved mobile usability.</p>
+            <ul class="check-list">
+              <li>UX friction &amp; heuristic audit</li>
+              <li>Modern responsive layouts</li>
+              <li>Brand visual refresh</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="cloud">
+            <span class="card-tag">Cloud &amp; Growth</span>
+            <h3>Cloud Deployment &amp; CI/CD</h3>
+            <p>Automated build pipelines, SSL configuration, and reliable hosting setups on modern cloud providers.</p>
+            <ul class="check-list">
+              <li>GitHub Actions &amp; static/cloud deploys</li>
+              <li>Zero-downtime release flows</li>
+              <li>Backup &amp; uptime alerts</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="cloud">
+            <span class="card-tag">Cloud &amp; Growth</span>
+            <h3>Speed &amp; Technical SEO</h3>
+            <p>Asset optimization, semantic markup, and Core Web Vitals tuning to boost organic visibility.</p>
+            <ul class="check-list">
+              <li>Lighthouse performance tuning</li>
+              <li>Structured metadata &amp; sitemaps</li>
+              <li>Monthly health reporting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pricing Toggle -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-kicker">Engagement Models</span>
+          <h2>Transparent Pricing Options</h2>
+          <div class="billing-toggle" role="group" aria-label="Toggle billing model">
+            <button type="button" class="toggle-btn is-active" data-billing="project">Project-Based</button>
+            <button type="button" class="toggle-btn" data-billing="retainer">Monthly Retainer</button>
+          </div>
+        </div>
+
+        <div class="cards-grid three-cols">
+          <article class="card pricing-card">
+            <h3>Starter</h3>
+            <p class="pricing-desc">Ideal for growing local businesses and launch pages.</p>
+            <p class="price-value" data-project="$799" data-retainer="$399/mo">$799</p>
+            <ul class="check-list">
+              <li>Up to 5 responsive pages</li>
+              <li>Contact form &amp; SEO basics</li>
+              <li>Deployment setup included</li>
+            </ul>
+            <a href="contact.html" class="btn btn-secondary">Choose Starter</a>
+          </article>
+
+          <article class="card pricing-card pricing-featured">
+            <span class="popular-badge">Most Popular</span>
+            <h3>Growth</h3>
+            <p class="pricing-desc">Best for startups scaling products and lead funnels.</p>
+            <p class="price-value" data-project="$1,899" data-retainer="$899/mo">$1,899</p>
+            <ul class="check-list">
+              <li>Custom UI/UX &amp; interactive features</li>
+              <li>Backend API &amp; database integration</li>
+              <li>Performance &amp; analytics setup</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Choose Growth</a>
+          </article>
+
+          <article class="card pricing-card">
+            <h3>Enterprise</h3>
+            <p class="pricing-desc">Dedicated engineering capacity for complex systems.</p>
+            <p class="price-value" data-project="Custom" data-retainer="$1,999/mo">Custom</p>
+            <ul class="check-list">
+              <li>Dedicated full-stack squad</li>
+              <li>Priority SLA &amp; cloud monitoring</li>
+              <li>Architecture &amp; security reviews</li>
+            </ul>
+            <a href="contact.html" class="btn btn-secondary">Request Proposal</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">NS</span>
+          <span class="brand-name">NexaScale Digital</span>
+        </a>
+        <p class="footer-desc">
+          Building modern web applications, thoughtful digital experiences, and scalable cloud solutions.
+        </p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact Info</h3>
+        <ul class="footer-links">
+          <li>hello@nexascaledigital.com</li>
+          <li>+91-98250-44110</li>
+          <li>Ring Road, Surat, Gujarat</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 NexaScale Digital. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll back to top" hidden>
+    &uarr;
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

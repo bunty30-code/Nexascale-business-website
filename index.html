@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NexaScale Digital — Full-service web engineering, UI/UX design, and cloud solutions for growing businesses.">
+  <title>NexaScale Digital | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">NS</span>
+        <span class="brand-name">NexaScale Digital</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="primary-menu" class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow-badge">Web Engineering &amp; Digital Strategy</span>
+          <h1>We Build Fast, Scalable Web Products That Grow Your Business</h1>
+          <p class="hero-text">
+            NexaScale Digital partners with startups and enterprises to design intuitive interfaces,
+            engineer reliable full-stack platforms, and optimize digital performance.
+          </p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary">Explore Services</a>
+            <a href="contact.html" class="btn btn-outline-light">Book Free Consultation</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Company highlights">
+          <h2>Why Businesses Trust Us</h2>
+          <div class="metrics-grid">
+            <div class="metric-item">
+              <strong>120+</strong>
+              <span>Projects Delivered</span>
+            </div>
+            <div class="metric-item">
+              <strong>98%</strong>
+              <span>Client Retention</span>
+            </div>
+            <div class="metric-item">
+              <strong>4.9/5</strong>
+              <span>Average Rating</span>
+            </div>
+            <div class="metric-item">
+              <strong>24/7</strong>
+              <span>Cloud Monitoring</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Core Services Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-kicker">What We Do</span>
+          <h2>End-to-End Digital Capabilities</h2>
+          <p>Focused engineering and design services tailored for measurable business outcomes.</p>
+        </div>
+
+        <div class="cards-grid three-cols">
+          <article class="card service-preview-card">
+            <span class="card-tag">Engineering</span>
+            <h3>Custom Web Development</h3>
+            <p>Responsive business websites, SaaS dashboards, and e-commerce platforms built with clean, maintainable code.</p>
+            <a href="services.html" class="text-link">View Web Services &rarr;</a>
+          </article>
+
+          <article class="card service-preview-card">
+            <span class="card-tag">Design</span>
+            <h3>UI/UX Product Design</h3>
+            <p>User-centered wireframes, design systems, and accessible prototypes crafted to improve customer conversion.</p>
+            <a href="services.html" class="text-link">View Design Services &rarr;</a>
+          </article>
+
+          <article class="card service-preview-card">
+            <span class="card-tag">Growth</span>
+            <h3>Cloud &amp; Performance SEO</h3>
+            <p>Core Web Vitals optimization, technical SEO audits, and automated deployment pipelines for fast load times.</p>
+            <a href="services.html" class="text-link">View Cloud Services &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Testimonials Carousel -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-kicker">Client Stories</span>
+          <h2>What Our Partners Say</h2>
+        </div>
+
+        <div class="testimonial-widget card" data-testimonial-widget>
+          <blockquote class="testimonial-quote" id="testimonial-quote">
+            "NexaScale Digital redesigned our customer portal and cut page load times by 62%. Their communication and execution were top-notch."
+          </blockquote>
+          <div class="testimonial-meta">
+            <strong id="testimonial-author">Rohan Mehta</strong>
+            <span id="testimonial-role">Founder, FinPulse Analytics</span>
+          </div>
+
+          <div class="testimonial-controls">
+            <button type="button" class="btn btn-secondary btn-sm" id="prev-testimonial" aria-label="Previous testimonial">
+              &larr; Prev
+            </button>
+            <div class="testimonial-dots" role="tablist" aria-label="Select testimonial">
+              <button type="button" class="dot is-active" data-index="0" aria-label="Testimonial 1"></button>
+              <button type="button" class="dot" data-index="1" aria-label="Testimonial 2"></button>
+              <button type="button" class="dot" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="next-testimonial" aria-label="Next testimonial">
+              Next &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call To Action Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Launch Your Next Digital Project?</h2>
+            <p>Tell us about your goals and get a tailored roadmap within 24 hours.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+            <a href="faq.html" class="btn btn-outline-light">Read FAQs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">NS</span>
+          <span class="brand-name">NexaScale Digital</span>
+        </a>
+        <p class="footer-desc">
+          Building modern web applications, thoughtful digital experiences, and scalable cloud solutions.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact Info</h3>
+        <ul class="footer-links">
+          <li>hello@nexascaledigital.com</li>
+          <li>+91-98250-44110</li>
+          <li>Ring Road, Surat, Gujarat</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 NexaScale Digital. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll back to top" hidden>
+    &uarr;
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
